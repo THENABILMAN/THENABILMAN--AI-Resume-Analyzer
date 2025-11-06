@@ -28,7 +28,7 @@ if "job_desc" not in st.session_state:
 
 
 # Title of the Project, change according to your style
-st.title("Tomar resume ta dawtoh dekhi 🫦🍑")
+st.title("Ai resume Analyzer")
 
 
 
@@ -174,4 +174,4 @@ if st.session_state.form_submitted:
         )
     
 
-# <-------------- AICDI --------------->
+# <-------------- done --------------->
